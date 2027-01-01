@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NaijaBite Kitchen | Demo Store by Vega Digital Solutions</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Inter, system-ui, sans-serif; background: #fffbeb; color: #1e293b; }
+    a { text-decoration: none; color: inherit; }
+    .topbar { background: #c2410c; color: white; text-align: center; padding: 0.5rem; font-size: 0.85rem; }
+    header { background: white; border-bottom: 1px solid #fed7aa; padding: 1rem 1.25rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 10; }
+    .logo { font-weight: 800; font-size: 1.3rem; color: #c2410c; }
+    .cart-btn { background: #c2410c; color: white; padding: 0.5rem 1rem; border-radius: 8px; font-weight: 600; font-size: 0.9rem; }
+    .hero { background: linear-gradient(135deg, #fff7ed, #ffedd5); padding: 2.5rem 1.25rem; text-align: center; }
+    .hero h1 { font-size: 1.75rem; margin-bottom: 0.5rem; }
+    .hero p { color: #64748b; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 1.5rem 1.25rem; }
+    .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.25rem; }
+    .product { background: white; border-radius: 12px; overflow: hidden; border: 1px solid #fed7aa; }
+    .product-img { height: 160px; background: #ffedd5; display: flex; align-items: center; justify-content: center; font-size: 3.5rem; }
+    .product-body { padding: 1rem; }
+    .product-body h3 { font-size: 1rem; margin-bottom: 0.25rem; }
+    .price { font-weight: 700; color: #c2410c; font-size: 1.1rem; }
+    .tag { display: inline-block; background: #fef3c7; color: #b45309; font-size: 0.7rem; font-weight: 600; padding: 0.15rem 0.5rem; border-radius: 4px; margin-top: 0.4rem; }
+    .btn { display: block; width: 100%; text-align: center; background: #c2410c; color: white; padding: 0.7rem; border-radius: 8px; font-weight: 600; margin-top: 0.75rem; border: none; cursor: pointer; font-size: 0.9rem; }
+    .btn:hover { background: #9a3412; }
+    .demo-note { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 1rem; margin: 2rem 0; text-align: center; font-size: 0.9rem; color: #1e40af; }
+    .checkout-bar { position: fixed; bottom: 0; left: 0; right: 0; background: white; border-top: 1px solid #e2e8f0; padding: 1rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 -4px 20px rgba(0,0,0,0.06); }
+    .checkout-bar .total { font-weight: 700; font-size: 1.1rem; }
+    .pay-btn { background: #2563eb; color: white; padding: 0.75rem 1.5rem; border-radius: 8px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="topbar">Demo Store • Built by Vega Digital Solutions</div>
+  <header>
+    <div class="logo">NaijaBite Kitchen</div>
+    <div class="cart-btn">🛒 Cart (0)</div>
+  </header>
+
+  <div class="hero">
+    <h1>Homemade Nigerian Food</h1>
+    <p>Fresh meals prepared daily. Order online & pay securely.</p>
+  </div>
+
+  <div class="container">
+    <div class="demo-note">
+      This is a <strong>demonstration store</strong> for food vendors. Shows menu items, prices and Paystack checkout flow.
+    </div>
+
+    <div class="products">
+      <div class="product">
+        <div class="product-img">🍛</div>
+        <div class="product-body">
+          <h3>Jollof Rice + Chicken</h3>
+          <div class="price">₦3,500</div>
+          <span class="tag">Popular</span>
+          <button class="btn" onclick="alert('Added to cart (demo)')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-img">🍲</div>
+        <div class="product-body">
+          <h3>Egusi Soup + Pounded Yam</h3>
+          <div class="price">₦4,200</div>
+          <span class="tag" style="background:#dcfce7;color:#166534;">Available</span>
+          <button class="btn" onclick="alert('Added to cart (demo)')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-img">🥘</div>
+        <div class="product-body">
+          <h3>Fried Rice Special</h3>
+          <div class="price">₦3,800</div>
+          <button class="btn" onclick="alert('Added to cart (demo)')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-img">🍗</div>
+        <div class="product-body">
+          <h3>Peppered Chicken (5pcs)</h3>
+          <div class="price">₦5,500</div>
+          <span class="tag" style="background:#fee2e2;color:#b91c1c;">Spicy</span>
+          <button class="btn" onclick="alert('Added to cart (demo)')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-img">🥤</div>
+        <div class="product-body">
+          <h3>Zobo Drink (1L)</h3>
+          <div class="price">₦1,200</div>
+          <button class="btn" onclick="alert('Added to cart (demo)')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-img">🍰</div>
+        <div class="product-body">
+          <h3>Chin Chin (Large Pack)</h3>
+          <div class="price">₦2,000</div>
+          <span class="tag">Snack</span>
+          <button class="btn" onclick="alert('Added to cart (demo)')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="checkout-bar">
+    <div>
+      <div style="font-size:0.8rem; color:#64748b;">Order Total</div>
+      <div class="total">₦0</div>
+    </div>
+    <a href="https://paystack.shop/pay/d9f5i5b-o8" target="_blank" rel="noopener" class="pay-btn">Pay with Paystack</a>
+  </div>
+
+  <div style="height:80px;"></div>
+</body>
+</html>
