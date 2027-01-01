@@ -3,12 +3,188 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Demonstration projects by Vega Digital Solutions — real estate, e-commerce and corporate website examples.">
+  <meta name="description" content="Demonstration projects by Vega Digital Solutions — realistic e-commerce, real estate and corporate website examples that business owners want to see.">
   <title>Portfolio | Vega Digital Solutions</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .demo-screen {
+      height: 280px;
+      background: #f8fafc;
+      border-radius: 12px 12px 0 0;
+      overflow: hidden;
+      position: relative;
+      font-family: Inter, system-ui, sans-serif;
+    }
+    .demo-bar {
+      height: 32px;
+      background: #1e293b;
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+      gap: 6px;
+    }
+    .demo-dot { width: 9px; height: 9px; border-radius: 50%; }
+    .demo-url {
+      flex: 1;
+      background: #334155;
+      border-radius: 4px;
+      height: 18px;
+      margin-left: 8px;
+      display: flex;
+      align-items: center;
+      padding: 0 8px;
+      font-size: 10px;
+      color: #94a3b8;
+    }
+    .demo-body { padding: 12px; height: calc(100% - 32px); overflow: hidden; color: #0f172a; }
+    
+    .ecom-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .ecom-cart {
+      background: #3b82f6;
+      color: white;
+      padding: 3px 8px;
+      border-radius: 12px;
+      font-size: 10px;
+    }
+    .ecom-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .ecom-product {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .ecom-img {
+      height: 55px;
+      background: linear-gradient(135deg, #e0e7ff, #c7d2fe);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+    }
+    .ecom-info { padding: 6px 8px; }
+    .ecom-name { font-size: 10px; font-weight: 600; margin-bottom: 2px; }
+    .ecom-price { font-size: 11px; font-weight: 700; color: #2563eb; }
+    .ecom-tag {
+      display: inline-block;
+      background: #fef3c7;
+      color: #b45309;
+      font-size: 8px;
+      font-weight: 600;
+      padding: 1px 5px;
+      border-radius: 4px;
+      margin-top: 3px;
+    }
+    .ecom-pay {
+      margin-top: 8px;
+      display: flex;
+      gap: 4px;
+      align-items: center;
+    }
+    .pay-badge {
+      background: #ecfdf5;
+      color: #059669;
+      font-size: 8px;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .re-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .re-search {
+      background: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 10px;
+      color: #64748b;
+      margin-bottom: 8px;
+    }
+    .re-card {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      display: flex;
+      overflow: hidden;
+      margin-bottom: 6px;
+    }
+    .re-img {
+      width: 70px;
+      background: linear-gradient(135deg, #dbeafe, #93c5fd);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+    .re-info { padding: 6px 8px; flex: 1; }
+    .re-title { font-size: 10px; font-weight: 600; }
+    .re-price { font-size: 12px; font-weight: 700; color: #2563eb; }
+    .re-meta { font-size: 9px; color: #64748b; margin-top: 2px; }
+
+    .corp-nav {
+      display: flex;
+      gap: 12px;
+      font-size: 10px;
+      font-weight: 500;
+      color: #475569;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .corp-hero {
+      background: linear-gradient(135deg, #1e3a5f, #3b82f6);
+      border-radius: 8px;
+      padding: 14px;
+      color: white;
+      margin-bottom: 10px;
+    }
+    .corp-hero h4 { font-size: 13px; margin-bottom: 4px; }
+    .corp-hero p { font-size: 9px; opacity: 0.85; }
+    .corp-btn {
+      display: inline-block;
+      background: white;
+      color: #1e3a5f;
+      font-size: 9px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 12px;
+      margin-top: 8px;
+    }
+    .corp-services {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 6px;
+    }
+    .corp-svc {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 8px 6px;
+      text-align: center;
+      font-size: 9px;
+      font-weight: 500;
+    }
+  </style>
 </head>
 <body>
   <header class="header">
@@ -44,112 +220,186 @@
     <div class="container">
       <div class="text-center">
         <h1 class="section-title">Demonstration Projects</h1>
-        <p class="section-subtitle">These are carefully crafted demonstration websites that showcase the quality and style of work we deliver. They are not live client projects.</p>
+        <p class="section-subtitle">Realistic website examples that show the features business owners actually care about — product prices, payment options, search, checkout and professional presentation.</p>
       </div>
 
       <div class="portfolio-grid">
-        <!-- Project 1: Real Estate -->
+
+        <!-- E-COMMERCE DEMO -->
         <div class="portfolio-card">
-          <div class="portfolio-image">
-            <span class="demo-label">Demo Project</span>
-            <div class="mockup">
-              <div class="mockup-header">
-                <div class="mockup-dot" style="background:#ef4444;"></div>
-                <div class="mockup-dot" style="background:#eab308;"></div>
-                <div class="mockup-dot" style="background:#22c55e;"></div>
+          <div class="demo-screen">
+            <div class="demo-bar">
+              <div class="demo-dot" style="background:#ef4444;"></div>
+              <div class="demo-dot" style="background:#eab308;"></div>
+              <div class="demo-dot" style="background:#22c55e;"></div>
+              <div class="demo-url">novacart.store</div>
+            </div>
+            <div class="demo-body">
+              <div class="ecom-header">
+                <span>NovaCart</span>
+                <span class="ecom-cart">Cart (2)</span>
               </div>
-              <div class="mockup-body">
-                <div class="mockup-line" style="width:40%; height:14px; background:rgba(59,130,246,0.4);"></div>
-                <div class="mockup-line"></div>
-                <div class="mockup-line short"></div>
-                <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:8px;">
-                  <div style="height:40px; background:rgba(255,255,255,0.06); border-radius:4px;"></div>
-                  <div style="height:40px; background:rgba(255,255,255,0.06); border-radius:4px;"></div>
+              <div class="ecom-grid">
+                <div class="ecom-product">
+                  <div class="ecom-img">T</div>
+                  <div class="ecom-info">
+                    <div class="ecom-name">Classic White Tee</div>
+                    <div class="ecom-price">N12,500</div>
+                    <span class="ecom-tag">New Arrival</span>
+                  </div>
                 </div>
-                <div class="mockup-line" style="margin-top:8px;"></div>
+                <div class="ecom-product">
+                  <div class="ecom-img">S</div>
+                  <div class="ecom-info">
+                    <div class="ecom-name">Urban Sneakers</div>
+                    <div class="ecom-price">N45,000</div>
+                    <span class="ecom-tag" style="background:#dcfce7;color:#166534;">In Stock</span>
+                  </div>
+                </div>
+                <div class="ecom-product">
+                  <div class="ecom-img">B</div>
+                  <div class="ecom-info">
+                    <div class="ecom-name">Leather Tote</div>
+                    <div class="ecom-price">N28,900</div>
+                    <span class="ecom-tag" style="background:#fee2e2;color:#b91c1c;">-15% Off</span>
+                  </div>
+                </div>
+                <div class="ecom-product">
+                  <div class="ecom-img">W</div>
+                  <div class="ecom-info">
+                    <div class="ecom-name">Minimal Watch</div>
+                    <div class="ecom-price">N67,000</div>
+                    <span class="ecom-tag">Bestseller</span>
+                  </div>
+                </div>
+              </div>
+              <div class="ecom-pay">
+                <span class="pay-badge">Paystack</span>
+                <span class="pay-badge">Flutterwave</span>
+                <span class="pay-badge">Bank Transfer</span>
               </div>
             </div>
           </div>
           <div class="portfolio-content">
-            <h3>Lumina Properties</h3>
-            <p>A premium real estate platform featuring property listings, advanced search filters, agent profiles and enquiry forms. Designed to convert serious buyers and renters.</p>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
+              <h3 style="margin:0;">NovaCart Store</h3>
+              <span style="background:rgba(139,92,246,0.9);color:white;font-size:0.7rem;font-weight:600;padding:0.25rem 0.6rem;border-radius:50px;">DEMO</span>
+            </div>
+            <p>Full e-commerce experience with real product prices, sale tags, stock status, shopping cart and multiple payment gateways (Paystack, Flutterwave, bank transfer). Built the way serious online stores look.</p>
             <div class="portfolio-tags">
-              <span class="tag">Real Estate</span>
-              <span class="tag">Property Listings</span>
+              <span class="tag">Product Pricing</span>
+              <span class="tag">Sale Tags</span>
+              <span class="tag">Payment Gateways</span>
+              <span class="tag">Shopping Cart</span>
+              <span class="tag">Checkout Ready</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- REAL ESTATE DEMO -->
+        <div class="portfolio-card">
+          <div class="demo-screen">
+            <div class="demo-bar">
+              <div class="demo-dot" style="background:#ef4444;"></div>
+              <div class="demo-dot" style="background:#eab308;"></div>
+              <div class="demo-dot" style="background:#22c55e;"></div>
+              <div class="demo-url">luminaproperties.ng</div>
+            </div>
+            <div class="demo-body">
+              <div class="re-header">
+                <span>Lumina Properties</span>
+                <span style="color:#2563eb;font-size:10px;">List Property</span>
+              </div>
+              <div class="re-search">Search location, price, type...</div>
+              <div class="re-card">
+                <div class="re-img">H</div>
+                <div class="re-info">
+                  <div class="re-title">4-Bed Detached Duplex</div>
+                  <div class="re-price">N185,000,000</div>
+                  <div class="re-meta">Lekki Phase 1 · 450sqm · For Sale</div>
+                </div>
+              </div>
+              <div class="re-card">
+                <div class="re-img">A</div>
+                <div class="re-info">
+                  <div class="re-title">Luxury 3-Bed Apartment</div>
+                  <div class="re-price">N95,000,000</div>
+                  <div class="re-meta">Victoria Island · 210sqm · For Sale</div>
+                </div>
+              </div>
+              <div class="re-card">
+                <div class="re-img">F</div>
+                <div class="re-info">
+                  <div class="re-title">2-Bed Serviced Flat</div>
+                  <div class="re-price">N3,500,000 /yr</div>
+                  <div class="re-meta">Ikeja GRA · Furnished · For Rent</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-content">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
+              <h3 style="margin:0;">Lumina Properties</h3>
+              <span style="background:rgba(139,92,246,0.9);color:white;font-size:0.7rem;font-weight:600;padding:0.25rem 0.6rem;border-radius:50px;">DEMO</span>
+            </div>
+            <p>Property listings with real Nigerian prices, location details, search filters and clear For Sale / For Rent tags. Designed so agents and buyers immediately understand the value.</p>
+            <div class="portfolio-tags">
+              <span class="tag">Property Prices</span>
               <span class="tag">Search Filters</span>
-              <span class="tag">Responsive</span>
+              <span class="tag">Location Tags</span>
+              <span class="tag">Enquiry Forms</span>
             </div>
           </div>
         </div>
 
-        <!-- Project 2: E-commerce -->
+        <!-- CORPORATE DEMO -->
         <div class="portfolio-card">
-          <div class="portfolio-image">
-            <span class="demo-label">Demo Project</span>
-            <div class="mockup">
-              <div class="mockup-header">
-                <div class="mockup-dot" style="background:#ef4444;"></div>
-                <div class="mockup-dot" style="background:#eab308;"></div>
-                <div class="mockup-dot" style="background:#22c55e;"></div>
+          <div class="demo-screen">
+            <div class="demo-bar">
+              <div class="demo-dot" style="background:#ef4444;"></div>
+              <div class="demo-dot" style="background:#eab308;"></div>
+              <div class="demo-dot" style="background:#22c55e;"></div>
+              <div class="demo-url">apexcorporate.com</div>
+            </div>
+            <div class="demo-body">
+              <div class="corp-nav">
+                <span style="color:#1e3a5f;font-weight:600;">Apex</span>
+                <span>Services</span>
+                <span>About</span>
+                <span>Insights</span>
+                <span style="margin-left:auto;background:#3b82f6;color:white;padding:2px 8px;border-radius:10px;font-size:9px;">Contact</span>
               </div>
-              <div class="mockup-body">
-                <div class="mockup-line" style="width:35%; height:12px; background:rgba(139,92,246,0.5);"></div>
-                <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px; margin-top:10px;">
-                  <div style="height:50px; background:rgba(255,255,255,0.07); border-radius:4px;"></div>
-                  <div style="height:50px; background:rgba(255,255,255,0.07); border-radius:4px;"></div>
-                  <div style="height:50px; background:rgba(255,255,255,0.07); border-radius:4px;"></div>
-                </div>
-                <div class="mockup-line" style="margin-top:10px;"></div>
-                <div class="mockup-line short"></div>
+              <div class="corp-hero">
+                <h4>Strategic Advisory for Growing Companies</h4>
+                <p>We help ambitious businesses scale with clarity and confidence.</p>
+                <span class="corp-btn">Book a Consultation</span>
+              </div>
+              <div class="corp-services">
+                <div class="corp-svc">Strategy</div>
+                <div class="corp-svc">Finance</div>
+                <div class="corp-svc">Expansion</div>
               </div>
             </div>
           </div>
           <div class="portfolio-content">
-            <h3>NovaCart Store</h3>
-            <p>A clean, conversion-focused e-commerce experience with product catalogue, shopping cart, secure checkout flow and order management. Built for speed and trust.</p>
-            <div class="portfolio-tags">
-              <span class="tag">E-commerce</span>
-              <span class="tag">Product Catalogue</span>
-              <span class="tag">Checkout</span>
-              <span class="tag">Mobile First</span>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
+              <h3 style="margin:0;">Apex Corporate</h3>
+              <span style="background:rgba(139,92,246,0.9);color:white;font-size:0.7rem;font-weight:600;padding:0.25rem 0.6rem;border-radius:50px;">DEMO</span>
             </div>
-          </div>
-        </div>
-
-        <!-- Project 3: Corporate -->
-        <div class="portfolio-card">
-          <div class="portfolio-image">
-            <span class="demo-label">Demo Project</span>
-            <div class="mockup">
-              <div class="mockup-header">
-                <div class="mockup-dot" style="background:#ef4444;"></div>
-                <div class="mockup-dot" style="background:#eab308;"></div>
-                <div class="mockup-dot" style="background:#22c55e;"></div>
-              </div>
-              <div class="mockup-body">
-                <div class="mockup-line" style="width:50%; height:16px; background:rgba(59,130,246,0.35);"></div>
-                <div class="mockup-line" style="margin-top:12px;"></div>
-                <div class="mockup-line short"></div>
-                <div class="mockup-line" style="width:80%; margin-top:8px;"></div>
-                <div style="height:36px; width:120px; background:rgba(59,130,246,0.3); border-radius:20px; margin-top:12px;"></div>
-              </div>
-            </div>
-          </div>
-          <div class="portfolio-content">
-            <h3>Apex Corporate</h3>
-            <p>A sophisticated corporate website designed for a professional services firm. Strong brand presence, clear service architecture and multiple conversion points throughout.</p>
+            <p>Clean corporate website with strong headline, clear call-to-action, service overview and professional navigation. Built to look trustworthy to decision-makers.</p>
             <div class="portfolio-tags">
-              <span class="tag">Corporate</span>
-              <span class="tag">Professional Services</span>
-              <span class="tag">Brand Focused</span>
               <span class="tag">Lead Generation</span>
+              <span class="tag">Clear CTAs</span>
+              <span class="tag">Service Cards</span>
+              <span class="tag">Professional Brand</span>
             </div>
           </div>
         </div>
+
       </div>
 
       <div class="text-center" style="margin-top: 3.5rem;">
-        <p style="color: var(--gray); margin-bottom: 1.5rem;">Want a website of this quality for your business?</p>
+        <p style="color: var(--gray); margin-bottom: 1.5rem;">These are demonstration projects. Your website will be custom-built for your brand and business goals.</p>
         <a href="contact.html" class="btn btn-primary">Request a Quote</a>
       </div>
     </div>
@@ -187,7 +437,7 @@
           <h4>Contact</h4>
           <ul class="footer-links">
             <li><a href="mailto:vdsnigeria@gmail.com">vdsnigeria@gmail.com</a></li>
-            <li><a href="https://wa.me/2348025028105" target="_blank" rel="noopener">+234 802 502 8105</a></li>
+            <li><a href="https://api.whatsapp.com/send?phone=2348025028105" target="_blank" rel="noopener">+234 802 502 8105</a></li>
             <li><a href="contact.html">Send a Message</a></li>
           </ul>
         </div>
@@ -199,7 +449,7 @@
     </div>
   </footer>
 
-  <a href="https://wa.me/2348025028105" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <a href="https://api.whatsapp.com/send?phone=2348025028105" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
     <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   </a>
 
