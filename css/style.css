@@ -12,7 +12,8 @@
   --blue-light: #60a5fa;
   --violet: #8b5cf6;
   --violet-light: #a78bfa;
-  --white: #f8fafc;
+  --white: #ffffff;
+  --off-white: #f1f5f9;
   --gray: #94a3b8;
   --gray-dark: #64748b;
   --gradient: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
@@ -385,13 +386,34 @@ h1, h2, h3, h4 {
 }
 
 .service-card {
-  background: var(--navy-card);
-  border: 1px solid rgba(255,255,255,0.06);
+  background: #1a2338;
+  border: 1px solid rgba(255,255,255,0.08);
   border-radius: var(--radius);
   padding: 2rem;
   transition: var(--transition);
   position: relative;
   overflow: hidden;
+}
+
+/* Light / white cards for contrast */
+.card-light {
+  background: var(--white);
+  color: #0f172a;
+  border: none;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+}
+
+.card-light h3,
+.card-light h4 {
+  color: #0f172a;
+}
+
+.card-light p {
+  color: #475569;
+}
+
+.card-light .learn-more {
+  color: #2563eb;
 }
 
 .service-card::before {
@@ -478,8 +500,8 @@ h1, h2, h3, h4 {
 }
 
 .value-item {
-  background: var(--navy-card);
-  border: 1px solid rgba(255,255,255,0.06);
+  background: #1a2338;
+  border: 1px solid rgba(255,255,255,0.1);
   border-radius: 12px;
   padding: 1.25rem;
 }
@@ -523,10 +545,10 @@ h1, h2, h3, h4 {
 }
 
 .portfolio-card {
-  background: var(--navy-card);
+  background: #1a2338;
   border-radius: var(--radius);
   overflow: hidden;
-  border: 1px solid rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
   transition: var(--transition);
 }
 
@@ -644,7 +666,7 @@ h1, h2, h3, h4 {
 }
 
 .pricing-card {
-  background: var(--navy-card);
+  background: #1a2338;
   border: 1px solid rgba(255,255,255,0.08);
   border-radius: var(--radius);
   padding: 2.25rem;
@@ -765,8 +787,8 @@ h1, h2, h3, h4 {
   display: flex;
   align-items: center;
   gap: 1rem;
-  background: var(--navy-card);
-  border: 1px solid rgba(255,255,255,0.06);
+  background: #1a2338;
+  border: 1px solid rgba(255,255,255,0.1);
   border-radius: 12px;
   padding: 1.15rem 1.25rem;
   transition: var(--transition);
@@ -801,7 +823,7 @@ h1, h2, h3, h4 {
 }
 
 .contact-form {
-  background: var(--navy-card);
+  background: #1a2338;
   border: 1px solid rgba(255,255,255,0.08);
   border-radius: var(--radius);
   padding: 2rem;
