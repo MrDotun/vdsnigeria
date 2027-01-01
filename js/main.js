@@ -79,7 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
       );
 
       // Open WhatsApp
-      window.open(`https://wa.me/2348025028105?text=${text}`, '_blank');
+      window.open(`https://api.whatsapp.com/send?phone=2348025028105&text=${text}`, '_blank');
 
       // Optional: reset form
       contactForm.reset();
